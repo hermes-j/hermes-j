@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I'm HyungJun Lee
 
 <!--
 **hermes-j/hermes-j** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=hermes-j&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/hermes-j"
+  width="600"
+  height="300"
+/>
+</a>
